@@ -1,0 +1,126 @@
+@import url("https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap");
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #F5F4EE;
+    color: #404040;
+    font-family: "Figtree", sans-serif;
+    overflow: hidden;
+}
+
+canvas {
+    display: block;
+    width: 100vw;
+    height: 100dvh;
+    touch-action: none;
+}
+
+header,
+footer {
+    position: fixed;
+    left: 28px;
+    right: 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    pointer-events: none;
+    gap: 12px;
+}
+
+header {
+    top: 24px;
+}
+
+footer {
+    bottom: 22px;
+}
+
+small,
+.mono {
+    font: 10px/1.5 "Figtree", sans-serif;
+    letter-spacing: .09em;
+}
+
+button {
+    pointer-events: auto;
+    background: transparent;
+    color: inherit;
+    border: 0;
+    border-bottom: 1px solid #404040;
+    padding: 7px 0;
+    cursor: pointer;
+    font: 11px "Figtree", sans-serif;
+}
+
+button:hover {
+    color: #404040;
+    background: #DCD68D;
+}
+
+#hint {
+    position: fixed;
+    bottom: 65px;
+    left: 28px;
+    font: 11px "Figtree", sans-serif;
+    opacity: .65;
+    pointer-events: none;
+    transition: opacity 2s;
+}
+
+#panel {
+    position: fixed;
+    inset: 0;
+    background: #F5F4EEed;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+}
+
+#panel.open {
+    display: flex;
+}
+
+article {
+    max-width: 430px;
+}
+
+h1 {
+    font-size: clamp(28px, 5vw, 58px);
+    font-weight: 600;
+    letter-spacing: -.05em;
+    line-height: 1.05;
+}
+
+p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+article button {
+    margin-right: 20px;
+}
+
+#preview {
+    width: 100%;
+    max-height: 30vh;
+    object-fit: contain;
+    object-position: left;
+    border: 1px solid #404040;
+}
+
+@media (max-width: 600px) {
+    header,
+    footer {
+        left: 15px;
+        right: 15px;
+    }
+
+    #hint {
+        left: 15px;
+    }
+}

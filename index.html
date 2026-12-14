@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Estado en transformación</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <canvas id="c">
+        </canvas>
+<header>
+    <span class="mono"></span>
+    <button id="restore">[recuperar origen]</button>
+</header>
+<div id="hint">acércate · mantén · arrastra · pulsa</div>
+<footer>
+    <small id="status">000 / 00:00</small>
+    <button id="finish">[conservar este estado]</button>
+</footer>
+<section id="panel">
+    <article>
+        <small id="label">REGISTRO / ESTADO ACTUAL</small>
+        <h1 id="message">Esto también es una versión.</h1>
+        <img id="preview" alt="Composición resultante">
+        <p id="desc"></p>
+        <button id="save">[descargar registro PNG]</button>
+        <button id="back">[seguir transformando]</button>
+    </article>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
